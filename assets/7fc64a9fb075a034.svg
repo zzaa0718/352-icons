@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#229;&#135;&#128;&#229;&#140;&#150;">
+<path id="Rectangle 225" d="M4.91221 4.20505L3.63942 5.47785L18.5536 20.3921L19.8264 19.1193L4.91221 4.20505Z" fill="black"/>
+<rect id="Rectangle 226" x="6.15771" y="15.7196" width="11.3344" height="1.8" fill="black"/>
+<path id="Rectangle 232" d="M3.53913 10.3535L3.53913 12.1535L10.8735 12.1535L10.8735 10.3535L3.53913 10.3535Z" fill="black"/>
+<path id="Rectangle 229" d="M15.7188 6.61548L17.5187 6.61548L17.5188 17.5819L15.7188 17.5819L15.7188 6.61548Z" fill="black"/>
+<path id="Rectangle 233" d="M10.2734 4.36902L12.0734 4.36902L12.0734 12.1444L10.2734 12.1444L10.2734 4.36902Z" fill="black"/>
+<mask id="stroke0_0_4" fill="white">
+<path d="M20.752 13.2469C20.752 7.72467 16.2753 3.24798 10.7531 3.24798H3.24798V10.7531C3.24798 16.2753 7.72467 20.752 13.2469 20.752H20.752V13.2469Z"/>
+</mask>
+<path id="Rectangle 234" d="M3.24798 3.24798H10.7531C16.2753 3.24798 20.752 7.72467 20.752 13.2469V20.752H13.2469C7.72467 20.752 3.24798 16.2753 3.24798 10.7531V3.24798Z" stroke-width="3.6" stroke="black" mask="url(#stroke0_0_4)"/>
+</g>
+</svg>
